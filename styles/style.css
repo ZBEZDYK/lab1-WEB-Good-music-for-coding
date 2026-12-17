@@ -1,0 +1,5 @@
+button {
+  color: white;
+  background-color: darkred;
+  animation: change-bg 10s step-end infinite;
+}

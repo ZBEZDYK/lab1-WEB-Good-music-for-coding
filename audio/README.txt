@@ -1,0 +1,16 @@
+audio/01-du-riechst-so-gut.mp3
+audio/02-seemann.mp3
+audio/03-du-hast.mp3
+audio/04-engel.mp3
+audio/05-sonne.mp3
+audio/06-mein-herz-brennt.mp3
+audio/07-ich-will.mp3
+audio/08-ohne-dich.mp3
+audio/09-amerika.mp3
+audio/10-mein-teil.mp3
+audio/11-benzin.mp3
+audio/12-rosenrot.mp3
+audio/13-pussy.mp3
+audio/14-haifisch.mp3
+audio/15-deutschland.mp3
+audio/16-zeit.mp3
